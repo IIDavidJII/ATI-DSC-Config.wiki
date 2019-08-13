@@ -11,3 +11,11 @@
 Repositories are user specific. There are not registered in a system wide context. To create the repository first define the install share in the powershell ISE environment with a variable. Be sure your install share actually exists before creating the repository.  
 
 `$path = '\\Server\$install'`
+
+`Import-Module PowershellGet
+ $repo = @{  Name = 'MyRepository'\
+             SourceLocation = $Path\
+  PublishLocation = $Path
+  InstallationPolicy = 'Trusted'
+          }
+Register-PSRepository @repo`
