@@ -43,5 +43,5 @@ Copy-Item -path c:\dsc_modules -destination C:\WINDOWS\system32\WindowsPowerShel
 ## Publish Modules
 
 ```
-Publish-Module -Name cDTC -Repository David_DSC
+Publish-Module -Name cDTC -Repository MyRepository
 ```
