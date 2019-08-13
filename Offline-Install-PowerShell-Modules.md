@@ -30,6 +30,11 @@ foreach($module in $modules){Save-Module -Name $module -Path c:\dsc_modules -rep
 ```
 
 ## Copy items from local machine to install share
-Modules will have to be pushed to the install share machine $PSModulePath environmental variable before they can be published to repository. Microsoft recommends you use C:\WINDOWS\system32\WindowsPowerShell\v1.0\Modules.
+Modules will have to be pushed to the install share machine $PSModulePath environmental variable before they can be published to repository. Microsoft recommends you use C:\WINDOWS\system32\WindowsPowerShell\v1.0\Modules. Be sure to use the -path parameter to match your particular source directory 
 
 `env:$PSModulePath -split ';'`
+
+To Move Files
+```
+Copy-Item -path c:\dsc_modules -destination C:\WINDOWS\system32\WindowsPowerShell\v1.0\Modules -recurse
+```
