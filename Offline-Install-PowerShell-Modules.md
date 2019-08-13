@@ -26,7 +26,8 @@ Modules will have to be downloaded from the powershell gallery for DSC configura
 
 ```
 $Modules = ('cDTC','ComputerManagementDSC','NetworkingDSC','xSystemSecurity')
-foreach($module in $modules){Save-Module -Name $module -Path c:\dsc_modules -repository PSGallery}
+foreach($module in $modules)
+  {Save-Module -Name $module -Path c:\dsc_modules -repository PSGallery}
 ```
 
 ## Copy items from local machine to install share
