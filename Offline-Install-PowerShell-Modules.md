@@ -45,3 +45,12 @@ Copy-Item -path c:\dsc_modules -destination C:\WINDOWS\system32\WindowsPowerShel
 ```
 Publish-Module -Name cDTC -Repository MyRepository
 ```
+
+## Enter persistent session to install
+
+The Enter-PSSession cmdlet starts an interactive session with a single remote computer. During the session the commands you type run on the remote computer as if you were directly on the remote computer. You can only have one interactive session at a time. Starting with powershell 6. it will be possible to establish a SSH tunnel.  Credentials can be specified with a parameter or inherited from local user by omitting. 
+
+```
+Enter-PSSession -computerName Server01
+Install-module -name cdtc -repository MyRepository
+```
