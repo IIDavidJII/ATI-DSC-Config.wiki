@@ -37,7 +37,7 @@ Modules will have to be pushed to the install share machine $PSModulePath enviro
 
 To Move Files
 ```
-Copy-Item -path c:\dsc_modules -destination C:\WINDOWS\system32\WindowsPowerShell\v1.0\Modules -recurse
+Copy-Item -path c:\dsc_modules\* -destination C:\WINDOWS\system32\WindowsPowerShell\v1.0\Modules -recurse
 ```
 
 ## Publish Modules
